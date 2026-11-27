@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger keeps one household's money in one place: track income and spending, plan category budgets, follow savings goals, and see every month at a glance.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAKklEQVR42mMQcTKgKWIYtWDUglELRi0YtWDUglELRi0YtWDUglELhooFANp/GB+EeSzoAAAAAElFTkSuQmCC">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/dashboard" aria-label="HomeLedger home">
+      <span class="brand-mark">H</span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">household budget</span>
+    </a>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/household" data-nav="household">Household</a>
+      <a href="#/settings" data-nav="settings">Tools</a>
+    </nav>
+    <div class="top-actions">
+      <span class="month-chip" id="monthChip" title="Current budget month"></span>
+      <a class="btn btn-small btn-light" href="#/transactions?action=add">+ Add money move</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p><strong>HomeLedger</strong> — one ledger for the whole household. Your data stays in this browser (local storage); nothing leaves the device unless you export it.</p>
+    <p class="footer-links">
+      <a href="#/settings">Export &amp; import</a> ·
+      <a href="#/reports">Monthly report</a> ·
+      <a href="#/goals">Savings goals</a> ·
+      <a href="#/household">Household members</a>
+    </p>
+    <p class="fine">Sample household “The Alvarez family” ships with the site so every screen shows real figures. Replace it with your own numbers from Tools → Reset or by importing your own file.</p>
+  </div>
+</footer>
+
+<noscript><p style="padding:2rem;text-align:center">HomeLedger needs JavaScript to add up your budget. Please enable it and reload.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
